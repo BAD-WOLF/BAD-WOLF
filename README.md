@@ -4,7 +4,7 @@
 
 ![3D GitHub Profile](https://raw.githubusercontent.com/BAD-WOLF/BAD-WOLF/refs/heads/output/3d/profile-night-rainbow.svg)
 
-<a href=https://github.com/BAD-WOLF/MatheusVieira_Portfolio>
+<a href=https://github.com/BAD-WOLF/PortfolioVieira>
   <img src=https://github.com/BAD-WOLF/BAD-WOLF/blob/2f92913fe35cd8e5d64429ce1adce0e59bedf258/output-onlinegiftools.gif align="right"/>
 </a>
 
@@ -20,18 +20,18 @@
 <details>
   <summary>🌱 Meu percurso na programação PHP:</summary>
   <ul>
-    <li><a href="https://github.com/BAD-WOLF/MatheusVieira_Portfolio/tree/develop/PHP/Fundamentos">Fundamentos da programação</a></li>
-    <li><a href="https://github.com/BAD-WOLF/STUDIES/tree/master/procedural/claculator">Programação procedural básica</a></li>
-    <li><a href="https://github.com/BAD-WOLF/MatheusVieira_Portfolio/tree/develop/PHP/Fundamentos/exemplos/functions">Modularização e reutilização de código</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/PHP/Fundamentos">Fundamentos da programação</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/PHP/Fundamentos/projetos/calculator_procedural">Programação procedural básica</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/PHP/Fundamentos/exemplos/functions">Modularização e reutilização de código</a></li>
     <br/>
     <li>
       <details>
         <summary>Orientação a objetos:</summary>
         <ul>
-          <li><a href="https://github.com/BAD-WOLF/MatheusVieira_Portfolio/blob/develop/PHP/OrientacaoObjetos/exemplos/abstracao.php">Abstração</a></li>
-          <li><a href="https://github.com/BAD-WOLF/MatheusVieira_Portfolio/blob/develop/PHP/OrientacaoObjetos/exemplos/encapsulamento.php">Encapsulamento</a></li>
-          <li><a href="https://github.com/BAD-WOLF/MatheusVieira_Portfolio/blob/develop/PHP/OrientacaoObjetos/exemplos/heranca.php">Herança</a></li>
-          <li><a href="https://github.com/BAD-WOLF/MatheusVieira_Portfolio/blob/develop/PHP/OrientacaoObjetos/exemplos/polimorfismo.php">Polimorfismo</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/OrientacaoObjetos/exemplos/abstracao.php">Abstração</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/OrientacaoObjetos/exemplos/encapsulamento.php">Encapsulamento</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/OrientacaoObjetos/exemplos/heranca.php">Herança</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/OrientacaoObjetos/exemplos/polimorfismo.php">Polimorfismo</a></li>
         </ul>
       </details>
     </li>
@@ -39,13 +39,13 @@
       <details>
         <summary>Freamework ( 𝑺𝒇. ):</summary>
         <ul>
-          <li>Instalação e configuração do Symfony</li>
-          <li>Desenvolvimento de aplicações web com Symfony</li>
-          <li>Utilização de bundles e extensões</li>
-          <li>Gestão de rotas e controladores</li>
-          <li>Integração de templates Twig</li>
-          <li>Autenticação e autorização</li>
-          <li>Testes de unidade e funcionais</li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/Symfony/InstalacaoConfiguracao/setup.md">Instalação e configuração do Symfony</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/PHP/Symfony/projetos/airport">Desenvolvimento de aplicações web com Symfony</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/Symfony/projetos/airport/config/bundles.php">Utilização de bundles e extensões</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/Symfony/Desenvolvimento/rotas.md">Gestão de rotas e controladores</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/Symfony/Desenvolvimento/templates_twig.md">Integração de templates Twig</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/Symfony/Desenvolvimento/autenticacao_autorizacao.md">Autenticação e autorização</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/Symfony/Desenvolvimento/teste_unidade_funcional.md">Testes de unidade e funcionais</a></li>
         </ul>
       </details>
     </li>
@@ -59,8 +59,8 @@
       <details>
         <summary><a href="https://github.com/BAD-WOLF/bad-wolf.github.io/tree/63c473535ed894e300179d7f5cc345d47afe7929">HTML/CSS</a></summary>
         <ul>
-          <li>Estruturação e estilização de páginas web</li>
-          <li>Design responsivo</li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/Web/HTML_CSS">Estruturação e estilização de páginas web</a></li>
+          <li><a href="https://github.com/BAD-WOLF/bad-wolf.github.io">Design responsivo</a></li>
         </ul>
       </details>
     </li>
@@ -68,13 +68,13 @@
     <details>
       <summary>Doctrine:</summary>
       <ul>
-        <li>Mapeamento objeto-relacional (ORM)</li>
-        <li>Configuração e utilização do Doctrine</li>
-        <li>Entidades e relacionamentos</li>
-        <li>Consulta e manipulação de dados com DQL</li>
-        <li>Ciclo de vida das entidades</li>
-        <li>Migrações de banco de dados</li>
-        <li>Integração com Symfony</li>
+        <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/Doctrine/mapeamento.md">Mapeamento objeto-relacional (ORM)</a></li>
+        <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/Doctrine/conceitos.md">Configuração e utilização do Doctrine</a></li>
+        <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/Doctrine/mapeamento.md#relacionamentos">Entidades e relacionamentos</a></li>
+        <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/Doctrine/exemplos/entidade_relacionamento.php">Consulta e manipulação de dados com DQL</a></li>
+        <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/Doctrine/conceitos.md#os-estados-de-uma-entidade">Ciclo de vida das entidades</a></li>
+        <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/Doctrine/mapeamento.md#migrations">Migrações de banco de dados</a></li>
+        <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/PHP/Symfony/projetos/airport/config/packages/doctrine.yaml">Integração com Symfony</a></li>
       </ul>
     </details>
     </li>
@@ -82,9 +82,9 @@
       <details>
         <summary>Python:</summary>
         <ul>
-          <li>Fundamentos da linguagem</li>
-          <li>Estruturas de dados</li>
-          <li>Programação orientada a objetos</li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Linguagens/Python/fundamentos.md">Fundamentos da linguagem</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Linguagens/Python/exemplos/listas_dicionarios.py">Estruturas de dados</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Linguagens/Python/projetos/calculadora_oop.py">Programação orientada a objetos</a></li>
         </ul>
       </details>
     </li>
@@ -92,8 +92,8 @@
       <details>
         <summary>Docker:</summary>
         <ul>
-          <li>Conceitos fundamentais de containers</li>
-          <li>Criação e gerenciamento de containers</li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Docker/conceitos.md">Conceitos fundamentais de containers</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Docker/containers.md">Criação e gerenciamento de containers</a></li>
         </ul>
       </details>
     </li>
@@ -101,12 +101,12 @@
       <details>
         <summary>MySQL:</summary>
         <ul>
-          <li>Fundamentos do banco de dados MySQL</li>
-          <li>Modelagem de dados relacionais</li>
-          <li>Consulta e manipulação de dados</li>
-          <li>Gestão de índices e otimização de consultas</li>
-          <li>Utilização de transações e controle de concorrência</li>
-          <li>Desenvolvimento de aplicações com MySQL</li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/MySQL/fundamentos.md">Fundamentos do banco de dados MySQL</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/MySQL/modelagem_dados.md">Modelagem de dados relacionais</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/MySQL/exemplos/consultas_basicas.sql">Consulta e manipulação de dados</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/MySQL/fundamentos.md#%C3%ADndices">Gestão de índices e otimização de consultas</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/BancoDados/MySQL/fundamentos.md#transa%C3%A7%C3%B5es">Utilização de transações e controle de concorrência</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/PHP/Symfony/projetos/airport#rodando">Desenvolvimento de aplicações com MySQL</a></li>
         </ul>
       </details>
     </li>
@@ -114,9 +114,9 @@
       <details>
         <summary>C/C++:</summary>
         <ul>
-          <li>Sintaxe básica e estruturas de controle</li>
-          <li>Ponteiros e alocação dinâmica de memória</li>
-          <li>Estruturas de dados e algoritmos básicos</li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Linguagens/C_C%2B%2B/fundamentos.md">Sintaxe básica e estruturas de controle</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Linguagens/C_C%2B%2B/memoria_dinamica.md">Ponteiros e alocação dinâmica de memória</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/Linguagens/C_C%2B%2B/projetos/lista_encadeada">Estruturas de dados e algoritmos básicos</a></li>
         </ul>
       </details>
     </li>
@@ -124,19 +124,19 @@
       <details>
         <summary>Git:</summary>
         <ul>
-          <li>Controle de versão distribuído</li>
-          <li>Repositórios locais e remotos</li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/conceitos.md">Controle de versão distribuído</a></li>
+          <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/exemplos/comandos_basicos.md#falar-com-o-servidor">Repositórios locais e remotos</a></li>
           <li>
             <details>
               <summary>Utilização do GitFlow:</summary>
               <ul>
-                <li>Branches principais (main/master e develop)</li>
-                <li>Feature branches</li>
-                <li>Release branches</li>
-                <li>Hotfix branches</li>
-                <li>Integração de branches</li>
-                <li>Versionamento semântico</li>
-                <li>Fluxo de trabalho colaborativo</li>
+                <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/GitFlow.md#as-branches">Branches principais (main/master e develop)</a></li>
+                <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/GitFlow.md#feature">Feature branches</a></li>
+                <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/GitFlow.md#release">Release branches</a></li>
+                <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/GitFlow.md#as-branches">Hotfix branches</a></li>
+                <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/conceitos.md#merge-x-rebase">Integração de branches</a></li>
+                <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/GitFlow.md#versionamento-sem%C3%A2ntico">Versionamento semântico</a></li>
+                <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/Ferramentas/Git/GitFlow.md#na-pr%C3%A1tica">Fluxo de trabalho colaborativo</a></li>
               </ul>
             </details>
           </li>
@@ -149,22 +149,22 @@
 <details>
   <summary>🧑‍💻 Experiência prática em:</summary>
   <ul>
-    <li>Desenvolvimento web com HTML/CSS, JavaScript e PHP</li>
-    <li>Desenvolvimento de aplicações Symfony</li>
-    <li>Desenvolvimento de APIs RESTful</li>
-    <li>Utilização de bancos de dados MySQL e relacionais</li>
-    <li>Implementação de containers Docker para desenvolvimento e implantação</li>
-    <li>Controle de versão com Git</li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/Web">Desenvolvimento web com HTML/CSS, JavaScript e PHP</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/PHP/Symfony/projetos/airport">Desenvolvimento de aplicações Symfony</a></li>
+    <li><a href="https://github.com/BAD-WOLF/StreamVibe">Desenvolvimento de APIs RESTful</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/BancoDados">Utilização de bancos de dados MySQL e relacionais</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/tree/develop/Ferramentas/Docker/exemplos">Implementação de containers Docker para desenvolvimento e implantação</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/commits/develop">Controle de versão com Git</a></li>
   </ul>
 </details>
 
 <details>
   <summary>🧐 Conhecimento conceitual em:</summary>
   <ul>
-    <li>Arquitetura de software</li>
-    <li>Padrões de projeto</li>
-    <li>Desenvolvimento ágil</li>
-    <li>Testes de software</li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/ConceitosAvancados/arquitetura_software.md">Arquitetura de software</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/ConceitosAvancados/padroes_projeto.md">Padrões de projeto</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/ConceitosAvancados/desenvolvimento_agil.md">Desenvolvimento ágil</a></li>
+    <li><a href="https://github.com/BAD-WOLF/PortfolioVieira/blob/develop/ConceitosAvancados/testes_software.md">Testes de software</a></li>
   </ul>
 </details>
 
